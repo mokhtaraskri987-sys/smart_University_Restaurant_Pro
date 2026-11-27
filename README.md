@@ -75,7 +75,7 @@ Smart_University_Restaurant_Pro/
 ├── requirements.txt                             # Dépendances Python
 ├── install_dependencies.bat                     # Installation rapide sous Windows
 ├── run_app.bat                                  # Lancement rapide sous Windows
-├── Smart_University_Restaurant_Pro_Presentation.pptx  # Support de présentation PowerPoint (14 slides)
+├── Smart_University_Restaurant_Pro_Presentation.pptx  # Support de présentation PowerPoint (15 slides)
 ├── PRESENTATION_SCRIPT.md                       # Script oral détaillé en français + Q&A soutenance
 ├── GUIDE_TN.md                                  # Guide explicatif en arabe tunisien
 ├── .gitignore                                   # Fichiers exclus du dépôt Git

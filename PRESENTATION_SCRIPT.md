@@ -1,6 +1,6 @@
 # 🎤 Script de Soutenance Orale — Smart University Restaurant Pro
 
-> **Conseil de préparation :** Ce document correspond **slide par slide** à la présentation `Smart_University_Restaurant_Pro_Presentation.pptx` (14 slides). Les textes entre guillemets sont exactement ce que vous pouvez dire à voix haute. Les encadrés **[Transition]** vous aident à enchaîner naturellement, et les notes **[À retenir]** résument les concepts techniques à maîtriser.
+> **Conseil de préparation :** Ce document correspond **slide par slide** à la présentation `Smart_University_Restaurant_Pro_Presentation.pptx` (15 slides). Les textes entre guillemets sont exactement ce que vous pouvez dire à voix haute. Les encadrés **[Transition]** vous aident à enchaîner naturellement, et les notes **[À retenir]** résument les concepts techniques à maîtriser.
 
 ---
 
@@ -10,7 +10,7 @@
 2. **Objectifs, Stack & Architecture** (Slides 3–5) — ~2 min
 3. **Données, Prétraitement & Modèles ML** (Slides 6–8) — ~2 min 30
 4. **Prédiction, K-Means & Application** (Slides 9–12) — ~2 min
-5. **Défis, Conclusion & Démonstration Live** (Slides 13–14 + Démo) — ~2 min
+5. **Défis, Versionnage Git, Conclusion & Démonstration Live** (Slides 13–15 + Démo) — ~2 min 30
 
 ---
 
@@ -169,11 +169,24 @@
 > 3. **Les ruptures non-linéaires :** une simple régression linéaire donnait de mauvaises performances sur les jours fériés et week-ends (MAE de 48,44). La comparaison multi-modèles a montré que les méthodes par arbres (notamment Gradient Boosting à 15,35) capturent parfaitement ces seuils.
 > 4. **La stabilité technique et UX :** j'ai corrigé les avertissements de dépréciation Streamlit/Pandas (`width="stretch"`, `dt.day_of_week`), sécurisé l'import de `KMeans` sous Windows et supprimé un blocage de saisie dans le formulaire d'ajout tout en gardant la validation SQLite côté serveur. »
 
-**[Transition]** : « Pour conclure, voici le bilan du projet et les améliorations envisageables pour aller encore plus loin. »
+**[Transition]** : « Une fois ces défis résolus, j'ai mis en place un workflow Git complet pour versionner et publier proprement le projet sur GitHub. »
 
 ---
 
-### Slide 14 — Conclusion & Perspectives d'Amélioration
+### Slide 14 — Versionnage Git & Publication GitHub
+> « Pour garantir la traçabilité du code et permettre à n'importe qui de réinstaller le projet facilement, j'ai suivi un workflow Git rigoureux :
+> 1. **Initialisation (`git init`) :** j'ai initialisé le dépôt local sur la branche principale `main`.
+> 2. **Filtrage via `.gitignore` et audit de sécurité :** j'ai exclu les fichiers inutiles ou temporaires (`__pycache__/`, `venv/`, `backup_original/`, `reports/*.csv`) et vérifié qu'aucun mot de passe ni clé secrète n'était présent. En revanche, j'ai bien conservé les éléments essentiels à l'exécution : la base `data/restaurant.db` et le modèle sauvegardé dans `models/`.
+> 3. **Indexation et commit (`git add .` puis `git commit -m "Initial commit"`) :** le commit initial (`fc8c4ef`) a enregistré les 16 fichiers propres du projet.
+> 4. **Liaison distante et publication (`git remote add origin` puis `git push -u origin main`) :** le projet complet est maintenant synchronisé sur le dépôt GitHub `smart_University_Restaurant_Pro`, avec un `README.md` détaillé et un `requirements.txt` prêt pour l'installation. »
+
+**[À retenir — Pourquoi Git & `.gitignore` ?]** : *En Data Science, on ne met jamais les environnements virtuels (`venv/`) ni les caches (`__pycache__/`) sur GitHub car ils sont lourds et spécifiques à une machine. On versionne le code source, `requirements.txt` et les artefacts nécessaires pour que le projet tourne immédiatement après un `git clone`.*
+
+**[Transition]** : « Pour conclure, voici le bilan global du projet et les améliorations envisageables pour aller encore plus loin. »
+
+---
+
+### Slide 15 — Conclusion & Perspectives d'Amélioration
 > « En conclusion, **Smart University Restaurant Pro** est une solution complète, modulaire et fonctionnelle qui relie la gestion opérationnelle quotidienne à l'intelligence artificielle. Elle permet de visualiser immédiatement le coût du gaspillage et d'anticiper la demande avec une erreur moyenne de seulement 15,35 plats en validation croisée.
 >
 > Comme perspectives d'amélioration, on pourrait :
