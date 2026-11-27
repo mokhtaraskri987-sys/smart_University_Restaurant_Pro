@@ -1,0 +1,32 @@
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+
+# Environment variables & sensitive files
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary, backup, and OS files
+backup_original/
+reports/*.csv
+*.log
+*.tmp
+*.bak
+~$*.pptx
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,418 @@
+/* ==========================================================================
+   Smart University Restaurant — Modern Design System (Atelier DSI)
+   Palette: Deep Navy, Modern Royal Blue, Emerald Green, Clean Slate & Pure White
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary-navy: #0F2942;
+    --primary-blue: #1E4E79;
+    --accent-blue: #2A75D3;
+    --accent-blue-light: #EEF5FC;
+    --accent-green: #10B981;
+    --accent-green-light: #ECFDF5;
+    --accent-amber: #F59E0B;
+    --accent-amber-light: #FFFBEB;
+    --accent-red: #EF4444;
+    --accent-red-light: #FEF2F2;
+
+    --bg-main: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --border-color: #E2E8F0;
+    --border-hover: #CBD5E1;
+    --text-primary: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #64748B;
+
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.02);
+    --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.06), 0 2px 4px -2px rgba(15, 23, 42, 0.04);
+    --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+    --shadow-hover: 0 12px 20px -3px rgba(30, 78, 121, 0.12), 0 4px 6px -2px rgba(30, 78, 121, 0.06);
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-full: 9999px;
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Base resets & typography */
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+.block-container {
+    padding-top: 1.8rem !important;
+    padding-bottom: 3rem !important;
+    max-width: 1280px !important;
+}
+
+/* --------------------------------------------------------------------------
+   Hero & Header Section
+   -------------------------------------------------------------------------- */
+.hero-banner {
+    background: linear-gradient(135deg, #0F2942 0%, #1E4E79 50%, #2A75D3 100%);
+    border-radius: var(--radius-lg);
+    padding: 28px 32px;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-banner::after {
+    content: "";
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin: 0;
+    color: #FFFFFF !important;
+    letter-spacing: -0.02em;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: #E2E8F0;
+    margin-top: 8px;
+    margin-bottom: 0;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* Header style outside hero */
+.main-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: var(--primary-navy);
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+}
+
+.sub-title {
+    font-size: 1rem;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   Modern KPI Cards
+   -------------------------------------------------------------------------- */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 18px 0 24px 0;
+}
+
+.kpi-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px 22px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--accent-blue);
+}
+
+.kpi-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.kpi-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+}
+
+.kpi-icon-wrap {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.kpi-icon-blue { background: var(--accent-blue-light); color: var(--accent-blue); }
+.kpi-icon-green { background: var(--accent-green-light); color: var(--accent-green); }
+.kpi-icon-amber { background: var(--accent-amber-light); color: var(--accent-amber); }
+.kpi-icon-red { background: var(--accent-red-light); color: var(--accent-red); }
+
+.kpi-value {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--primary-navy);
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.kpi-footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.kpi-badge {
+    padding: 3px 8px;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 0.78rem;
+}
+.kpi-badge-green { background: var(--accent-green-light); color: #065F46; }
+.kpi-badge-red { background: var(--accent-red-light); color: #991B1B; }
+.kpi-badge-blue { background: var(--accent-blue-light); color: #1E40AF; }
+
+/* Native Streamlit metric override fallback */
+div[data-testid="stMetric"] {
+    background: #FFFFFF !important;
+    border: 1px solid var(--border-color) !important;
+    padding: 16px 20px !important;
+    border-radius: var(--radius-md) !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: var(--transition) !important;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md) !important;
+    border-color: var(--accent-blue) !important;
+}
+
+div[data-testid="stMetric"] label {
+    font-size: 0.86rem !important;
+    font-weight: 600 !important;
+    color: var(--text-muted) !important;
+}
+
+div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
+    font-size: 1.75rem !important;
+    font-weight: 800 !important;
+    color: var(--primary-navy) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Modern Buttons with Hover & Transitions
+   -------------------------------------------------------------------------- */
+div.stButton > button {
+    border-radius: var(--radius-sm) !important;
+    font-weight: 600 !important;
+    font-size: 0.92rem !important;
+    padding: 0.55rem 1.25rem !important;
+    transition: var(--transition) !important;
+    border: 1px solid transparent !important;
+}
+
+/* Primary Button */
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #1E4E79 0%, #2A75D3 100%) !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 2px 6px rgba(42, 117, 211, 0.28) !important;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    background: linear-gradient(135deg, #173E61 0%, #1F62B8 100%) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 14px rgba(42, 117, 211, 0.38) !important;
+}
+
+div.stButton > button[kind="primary"]:active {
+    transform: translateY(0) !important;
+}
+
+/* Secondary Button */
+div.stButton > button[kind="secondary"] {
+    background: #FFFFFF !important;
+    color: var(--primary-blue) !important;
+    border: 1px solid #CBD5E1 !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+div.stButton > button[kind="secondary"]:hover {
+    background: var(--accent-blue-light) !important;
+    border-color: var(--accent-blue) !important;
+    color: var(--accent-blue) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Sidebar Styling
+   -------------------------------------------------------------------------- */
+section[data-testid="stSidebar"] {
+    background-color: #F8FAFC !important;
+    border-right: 1px solid var(--border-color) !important;
+}
+
+section[data-testid="stSidebar"] div.stRadio > label {
+    font-size: 0.85rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    color: var(--text-muted) !important;
+    letter-spacing: 0.05em !important;
+}
+
+section[data-testid="stSidebar"] div.stRadio div[role="radiogroup"] label {
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: var(--radius-sm) !important;
+    padding: 10px 14px !important;
+    margin-bottom: 6px !important;
+    transition: var(--transition) !important;
+    cursor: pointer !important;
+}
+
+section[data-testid="stSidebar"] div.stRadio div[role="radiogroup"] label:hover {
+    background: var(--accent-blue-light) !important;
+    border-color: var(--accent-blue) !important;
+    color: var(--accent-blue) !important;
+}
+
+/* Sidebar header badge */
+.sidebar-brand-box {
+    background: linear-gradient(135deg, #0F2942 0%, #1E4E79 100%);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    color: #FFFFFF;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: var(--shadow-sm);
+}
+
+.sidebar-brand-text h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.sidebar-brand-text p {
+    margin: 2px 0 0 0;
+    font-size: 0.78rem;
+    color: #94A3B8;
+}
+
+/* --------------------------------------------------------------------------
+   Academic & Informational Callouts
+   -------------------------------------------------------------------------- */
+.academic-card {
+    background: #FFFFFF;
+    border: 1px solid var(--border-color);
+    border-left: 5px solid var(--accent-blue);
+    border-radius: var(--radius-md);
+    padding: 16px 20px;
+    margin: 16px 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.academic-card-green {
+    border-left-color: var(--accent-green);
+    background: #F0FDF4;
+}
+
+.academic-card-amber {
+    border-left-color: var(--accent-amber);
+    background: #FFFBEB;
+}
+
+.section-badge {
+    background: linear-gradient(135deg, #EEF5FC 0%, #E0EFFE 100%);
+    color: #1E40AF;
+    padding: 6px 14px;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 14px;
+    border: 1px solid #BFDBFE;
+}
+
+.section-badge-green {
+    background: #ECFDF5;
+    color: #065F46;
+    border-color: #A7F3D0;
+}
+
+/* --------------------------------------------------------------------------
+   Tables & DataFrames
+   -------------------------------------------------------------------------- */
+div[data-testid="stDataFrame"] {
+    background: #FFFFFF;
+    border: 1px solid var(--border-color) !important;
+    border-radius: var(--radius-md) !important;
+    overflow: hidden !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Form Controls & Expanders
+   -------------------------------------------------------------------------- */
+div[data-testid="stExpander"] {
+    border: 1px solid var(--border-color) !important;
+    border-radius: var(--radius-md) !important;
+    background: #FFFFFF !important;
+    box-shadow: var(--shadow-sm) !important;
+    margin-bottom: 16px !important;
+}
+
+div[data-testid="stExpander"] summary {
+    font-weight: 600 !important;
+    color: var(--primary-navy) !important;
+    padding: 12px 18px !important;
+}
+
+div[data-testid="stForm"] {
+    border: 1px solid var(--border-color) !important;
+    border-radius: var(--radius-md) !important;
+    padding: 22px !important;
+    background: #FFFFFF !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+input, select, textarea {
+    border-radius: var(--radius-sm) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.footer-container {
+    text-align: center;
+    padding: 24px 0 10px 0;
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    border-top: 1px solid var(--border-color);
+    margin-top: 36px;
+}

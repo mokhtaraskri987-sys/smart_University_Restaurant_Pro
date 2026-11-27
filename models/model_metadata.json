@@ -1,0 +1,100 @@
+{
+  "model_name": "Gradient Boosting",
+  "trained_at": "2026-11-27 22:03:45",
+  "records_used": 405,
+  "train_records": 324,
+  "test_records": 81,
+  "holdout_test_mae": 20.72,
+  "holdout_test_rmse": 35.59,
+  "holdout_test_r2": 0.956,
+  "comparison_table": [
+    {
+      "Modèle": "Gradient Boosting",
+      "MAE (moy.)": 15.35,
+      "MAE (écart-type)": 1.22,
+      "RMSE (moy.)": 18.79,
+      "R2 (moy.)": 0.99
+    },
+    {
+      "Modèle": "Forêt aléatoire",
+      "MAE (moy.)": 15.85,
+      "MAE (écart-type)": 1.58,
+      "RMSE (moy.)": 19.98,
+      "R2 (moy.)": 0.989
+    },
+    {
+      "Modèle": "Arbre de décision",
+      "MAE (moy.)": 16.03,
+      "MAE (écart-type)": 1.68,
+      "RMSE (moy.)": 20.34,
+      "R2 (moy.)": 0.989
+    },
+    {
+      "Modèle": "KNN (k=5)",
+      "MAE (moy.)": 22.36,
+      "MAE (écart-type)": 3.55,
+      "RMSE (moy.)": 30.78,
+      "R2 (moy.)": 0.974
+    },
+    {
+      "Modèle": "Régression linéaire",
+      "MAE (moy.)": 48.44,
+      "MAE (écart-type)": 4.52,
+      "RMSE (moy.)": 67.44,
+      "R2 (moy.)": 0.876
+    },
+    {
+      "Modèle": "Modèle de référence (moyenne)",
+      "MAE (moy.)": 182.01,
+      "MAE (écart-type)": 3.79,
+      "RMSE (moy.)": 194.9,
+      "R2 (moy.)": -0.021
+    }
+  ],
+  "feature_importances": [
+    {
+      "Variable": "day_of_week",
+      "Importance": 0.4157328771527809
+    },
+    {
+      "Variable": "is_weekend",
+      "Importance": 0.3176716266842393
+    },
+    {
+      "Variable": "is_holiday",
+      "Importance": 0.24641555605004675
+    },
+    {
+      "Variable": "is_exam_day",
+      "Importance": 0.012465917491346531
+    },
+    {
+      "Variable": "day_of_month",
+      "Importance": 0.002974874713830458
+    },
+    {
+      "Variable": "weather_Rainy",
+      "Importance": 0.0014590175609043247
+    },
+    {
+      "Variable": "weather_Cold",
+      "Importance": 0.0008697012981171757
+    },
+    {
+      "Variable": "weather_Sunny",
+      "Importance": 0.0008695529096147924
+    },
+    {
+      "Variable": "month",
+      "Importance": 0.0008266889681588241
+    },
+    {
+      "Variable": "weather_Cloudy",
+      "Importance": 0.0007141871709608341
+    },
+    {
+      "Variable": "meal_type_Lunch",
+      "Importance": 0.0
+    }
+  ]
+}
